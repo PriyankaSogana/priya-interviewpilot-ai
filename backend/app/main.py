@@ -26,6 +26,7 @@ app = FastAPI(
 origins = [
     "http://localhost:5173",
     "https://interviewpilot-ai-umber.vercel.app",
+    "https://priya-interviewpilot-ai.vercel.app"
 ]
 
 app.add_middleware(
