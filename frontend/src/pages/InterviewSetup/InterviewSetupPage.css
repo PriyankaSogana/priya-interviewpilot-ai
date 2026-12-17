@@ -1,0 +1,242 @@
+.setup-form{
+
+max-width:850px;
+
+margin:40px auto;
+
+display:flex;
+
+flex-direction:column;
+
+gap:25px;
+
+}
+
+
+
+.setup-form .card{
+
+background:#172033;
+
+}
+
+
+
+.setup-section{
+
+display:flex;
+
+flex-direction:column;
+
+gap:14px;
+
+}
+
+
+
+.setup-section h2{
+
+color:white;
+
+font-size:22px;
+
+margin-bottom:15px;
+
+}
+
+
+
+.setup-section label{
+
+color:#cbd5e1;
+
+font-weight:600;
+
+font-size:14px;
+
+margin-top:8px;
+
+}
+
+
+
+.setup-section input,
+.setup-section textarea,
+.setup-section select{
+
+width:100%;
+
+background:#0f172a;
+
+border:1px solid #334155;
+
+color:white;
+
+border-radius:12px;
+
+padding:14px;
+
+}
+
+
+
+.setup-section input:focus,
+.setup-section textarea:focus,
+.setup-section select:focus{
+
+outline:none;
+
+border-color:#6366f1;
+
+}
+
+
+
+.mode-description{
+
+color:#94a3b8;
+
+font-size:13px;
+
+}
+
+
+
+.setup-form button{
+
+margin-top:25px;
+
+height:50px;
+
+font-size:16px;
+
+}
+
+.start-interview-btn {
+
+
+    width:100%;
+
+
+    height:55px;
+
+
+    margin-top:30px;
+
+
+    border-radius:14px;
+
+
+    background:
+    linear-gradient(
+        135deg,
+        #6366f1,
+        #8b5cf6
+    );
+
+
+    color:white;
+
+
+    font-size:18px;
+
+
+    font-weight:700;
+
+
+    border:none;
+
+
+    cursor:pointer;
+
+
+    transition:all .3s ease;
+
+
+}
+
+
+
+.start-interview-btn:hover {
+
+
+    transform:
+    translateY(-3px);
+
+
+    box-shadow:
+
+    0 15px 30px
+    rgba(99,102,241,.35);
+
+
+}
+
+
+
+.start-interview-btn:disabled {
+
+
+    opacity:.6;
+
+
+    cursor:not-allowed;
+
+
+}
+
+.job-description-section{
+
+    margin:40px 0;
+
+}
+
+.job-description-section h3{
+
+    font-size:26px;
+
+    margin-bottom:10px;
+
+}
+
+.job-description-section p{
+
+    color:#94a3b8;
+
+    margin-bottom:20px;
+
+    line-height:1.7;
+
+}
+
+.job-description-input{
+
+    width:100%;
+
+    min-height:260px;
+
+    resize:vertical;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    font-size:16px;
+
+    background:#111827;
+
+    border:1px solid #334155;
+
+    color:white;
+
+    line-height:1.8;
+
+}
+
+.job-description-input:focus{
+
+    outline:none;
+
+    border-color:#6366f1;
+
+}

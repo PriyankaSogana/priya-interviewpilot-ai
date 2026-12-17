@@ -1,0 +1,29 @@
+.app-card {
+  position: relative;
+  background: var(--surface-solid);
+  background-image: linear-gradient(160deg, rgba(255,255,255,0.035), transparent 60%);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border);
+  transition: transform var(--duration-base) var(--ease-silk),
+              box-shadow var(--duration-base) var(--ease-silk),
+              border-color var(--duration-base) var(--ease-silk);
+}
+
+.app-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-lg);
+}
+
+.app-card.interactive {
+  cursor: pointer;
+}
+
+.app-card.interactive:hover {
+  transform: translateY(-4px);
+}
+
+.app-card.glow:hover {
+  box-shadow: var(--shadow-glow);
+}

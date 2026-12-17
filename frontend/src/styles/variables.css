@@ -1,0 +1,63 @@
+:root {
+  /* ---- Brand ---- */
+  --primary: #6366F1;
+  --primary-light: #818CF8;
+  --primary-dark: #4F46E5;
+  --accent: #22D3EE;
+  --accent-violet: #A78BFA;
+
+  /* ---- Semantic ---- */
+  --success: #34D399;
+  --danger: #F87171;
+  --warning: #FBBF24;
+  --info: #60A5FA;
+
+  /* ---- Surface (dark theme) ---- */
+  --bg: #08090D;
+  --bg-elevated: #0D0F17;
+  --surface: rgba(255, 255, 255, 0.04);
+  --surface-hover: rgba(255, 255, 255, 0.07);
+  --surface-solid: #12141C;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.14);
+
+  /* ---- Text ---- */
+  --text: #F5F6FA;
+  --text-muted: #9CA3B8;
+  --text-faint: #6B7280;
+
+  /* ---- Gradients ---- */
+  --gradient-brand: linear-gradient(135deg, #6366F1 0%, #8B5CF6 50%, #22D3EE 100%);
+  --gradient-brand-soft: linear-gradient(135deg, rgba(99,102,241,.18) 0%, rgba(139,92,246,.14) 50%, rgba(34,211,238,.12) 100%);
+  --gradient-glow: radial-gradient(circle at 50% 0%, rgba(99,102,241,.25), transparent 60%);
+
+  /* ---- Elevation ---- */
+  --shadow-sm: 0 2px 8px rgba(0,0,0,.24);
+  --shadow-md: 0 8px 24px rgba(0,0,0,.32);
+  --shadow-lg: 0 20px 48px rgba(0,0,0,.42);
+  --shadow-glow: 0 0 0 1px rgba(99,102,241,.25), 0 8px 32px rgba(99,102,241,.22);
+
+  /* ---- Shape ---- */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 999px;
+
+  /* ---- Motion ---- */
+  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 0.18s;
+  --duration-base: 0.32s;
+  --duration-slow: 0.6s;
+
+  /* ---- Type ---- */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --max-width: 1280px;
+
+  /* ---- Legacy aliases kept for any component still referencing old tokens ---- */
+  --background: var(--bg);
+  --radius: var(--radius-md);
+  --shadow: var(--shadow-md);
+  --secondary: var(--accent-violet);
+  --text-light: var(--text-muted);
+}

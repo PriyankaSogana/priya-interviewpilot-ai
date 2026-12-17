@@ -1,0 +1,6 @@
+.text-interview {
+  max-width: 780px;
+  margin: 0 auto;
+  padding-bottom: 60px;
+  animation: fadeIn 0.5s var(--ease-silk) both;
+}

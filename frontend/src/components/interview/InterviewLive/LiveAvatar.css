@@ -1,0 +1,189 @@
+.video-tile {
+  position: relative;
+  background: var(--surface-solid);
+  background-image: linear-gradient(160deg, rgba(255,255,255,0.035), transparent 55%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  min-height: 420px;
+  overflow: hidden;
+}
+
+.tile-label {
+  margin-bottom: 8px;
+}
+
+.tile-role-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.live-avatar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.avatar-circle {
+  position: relative;
+  width: 168px;
+  height: 168px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.avatar-circle img {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  object-fit: cover;
+  z-index: 5;
+  border: 3px solid var(--border-strong);
+  box-shadow: var(--shadow-md);
+  animation: breathe 4.5s ease-in-out infinite;
+}
+
+.ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1.5px solid rgba(99, 102, 241, 0.28);
+  opacity: 0;
+}
+
+.ring1 { width: 140px; height: 140px; }
+.ring2 { width: 156px; height: 156px; }
+.ring3 { width: 168px; height: 168px; }
+
+.avatar-circle.idle img {
+  animation: breathe 4.5s ease-in-out infinite;
+}
+
+.avatar-circle.speaking img {
+  border-color: var(--primary-light);
+  box-shadow: 0 0 0 4px rgba(99,102,241,.18), 0 0 32px rgba(99,102,241,.5);
+  animation: none;
+}
+
+.avatar-circle.speaking .ring {
+  border-color: var(--primary-light);
+  opacity: 1;
+  animation: ringPulse 1.4s infinite;
+}
+
+.avatar-circle.listening img {
+  border-color: var(--success);
+  box-shadow: 0 0 0 4px rgba(52,211,153,.16), 0 0 24px rgba(52,211,153,.35);
+  animation: micPulse 1.1s ease-in-out infinite;
+}
+
+.avatar-circle.listening .ring {
+  border-color: var(--success);
+  opacity: 1;
+  animation: ringPulse 1.8s infinite;
+}
+
+.avatar-circle.thinking img {
+  border-color: var(--accent-violet);
+  box-shadow: 0 0 24px rgba(167,139,250,.4);
+  animation: none;
+}
+
+.avatar-circle.thinking .ring {
+  border-color: var(--accent-violet);
+  opacity: 1;
+  animation: ringRotate 6s linear infinite;
+}
+.ring2.thinking, .avatar-circle.thinking .ring2 { animation-direction: reverse; }
+
+@keyframes breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.035); }
+}
+
+@keyframes micPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@keyframes ringPulse {
+  0% { transform: scale(0.9); opacity: 0.7; }
+  100% { transform: scale(1.35); opacity: 0; }
+}
+
+@keyframes ringRotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.live-avatar h2 {
+  margin: 4px 0 2px;
+  font-size: 1.3rem;
+  color: var(--text);
+}
+
+.live-avatar p {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-bottom: 16px;
+}
+
+.state-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 16px;
+  border-radius: var(--radius-full);
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  font-weight: 600;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.state-pill.speaking { color: var(--primary-light); border-color: rgba(99,102,241,.4); }
+.state-pill.speaking svg { animation: iconBlink 1s infinite; }
+
+.state-pill.listening { color: var(--success); border-color: rgba(52,211,153,.4); }
+.state-pill.listening svg { animation: iconBlink 0.9s infinite; }
+
+.state-pill.thinking { color: var(--accent-violet); border-color: rgba(167,139,250,.4); }
+.state-pill.thinking svg { animation: spin 1.6s linear infinite; }
+
+@keyframes iconBlink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.avatar-visual {
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 14px;
+}
+
+@media (max-width: 640px) {
+  .video-tile { min-height: 320px; padding: 24px 18px; }
+  .avatar-circle { width: 128px; height: 128px; }
+  .avatar-circle img { width: 96px; height: 96px; }
+}
